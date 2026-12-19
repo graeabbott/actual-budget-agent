@@ -1,0 +1,23 @@
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+config.json
+*.pem
+
+# Budget data, snapshots, agent databases: never commit
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
